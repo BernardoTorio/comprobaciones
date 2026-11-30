@@ -1,8 +1,8 @@
 # Comprobación de «automatismos»
 
-29/11/2026 13:43 · 50 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
+30/11/2026 15:59 · 50 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
 
-**0 errores · 0 avisos · 0 páginas con cambios de aspecto**
+**0 errores · 0 avisos · 4 páginas con cambios de aspecto**
 
 ## Errores
 
@@ -14,7 +14,10 @@ Ninguno.
 
 ## Cambios de aspecto
 
-Ninguna página se ve distinta que antes.
+- `arranque_curvas.html`: cambia en escritorio-claro (menos del 0,1 %), movil-claro (0,2 %), escritorio-oscuro (menos del 0,1 %), movil-oscuro (0,2 %) · cambios/arranque_curvas__escritorio-claro.png · cambios/arranque_curvas__movil-claro.png
+- `cuadro_motores.html`: cambia en escritorio-claro (menos del 0,1 %), movil-claro (0,1 %), escritorio-oscuro (menos del 0,1 %), movil-oscuro (0,1 %) · cambios/cuadro_motores__escritorio-claro.png · cambios/cuadro_motores__movil-claro.png
+- `index.html`: cambia en escritorio-claro (9,0 %), movil-claro (9,9 %), escritorio-oscuro (10,6 %), movil-oscuro (12,8 %) · cambios/index__escritorio-claro.png · cambios/index__movil-claro.png
+- `proteger_motor.html`: cambia en escritorio-claro (13,5 %), movil-claro (23,0 %), escritorio-oscuro (18,6 %), movil-oscuro (30,3 %) · cambios/proteger_motor__escritorio-claro.png · cambios/proteger_motor__movil-claro.png
 
 ## Para saber
 
