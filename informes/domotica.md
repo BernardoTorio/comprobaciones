@@ -1,8 +1,8 @@
 # Comprobación de «domotica»
 
-05/12/2026 13:35 · 14 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
+06/12/2026 13:48 · 14 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
 
-**0 errores · 0 avisos · 1 páginas con cambios de aspecto**
+**0 errores · 0 avisos · 0 páginas con cambios de aspecto**
 
 ## Errores
 
@@ -14,7 +14,7 @@ Ninguno.
 
 ## Cambios de aspecto
 
-- `plc-cronograma.html`: cambia en escritorio-claro (0,6 %), movil-claro (15,0 %), escritorio-oscuro (0,5 %), movil-oscuro (17,6 %) · cambios/plc-cronograma__escritorio-claro.png · cambios/plc-cronograma__movil-claro.png
+Ninguna página se ve distinta que antes.
 
 ## Para saber
 
