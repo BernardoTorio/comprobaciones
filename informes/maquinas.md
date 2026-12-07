@@ -1,12 +1,12 @@
 # Comprobación de «maquinas»
 
-06/12/2026 13:51 · 41 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
+07/12/2026 15:56 · 41 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
 
-**1 errores · 0 avisos · 0 páginas con cambios de aspecto**
+**0 errores · 0 avisos · 0 páginas con cambios de aspecto**
 
 ## Errores
 
-- en la web publicada, `homologos.html` no responde (HTTP Error 503: Service Unavailable)
+Ninguno.
 
 ## Avisos
 
