@@ -1,8 +1,8 @@
 # Comprobación de «domotica»
 
-10/12/2026 19:58 · 14 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
+11/12/2026 21:10 · 14 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
 
-**0 errores · 0 avisos · 0 páginas con cambios de aspecto**
+**0 errores · 0 avisos · 1 páginas con cambios de aspecto**
 
 ## Errores
 
@@ -14,7 +14,7 @@ Ninguno.
 
 ## Cambios de aspecto
 
-Ninguna página se ve distinta que antes.
+- `index.html`: cambia en escritorio-claro (1,0 %), movil-claro (0,5 %), escritorio-oscuro (1,0 %), movil-oscuro (0,5 %) · cambios/index__escritorio-claro.png · cambios/index__movil-claro.png
 
 ## Para saber
 

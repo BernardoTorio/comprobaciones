@@ -1,8 +1,8 @@
 # Comprobación de «automatismos»
 
-10/12/2026 20:02 · 51 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
+11/12/2026 21:13 · 51 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
 
-**0 errores · 0 avisos · 1 páginas con cambios de aspecto**
+**0 errores · 0 avisos · 0 páginas con cambios de aspecto**
 
 ## Errores
 
@@ -14,7 +14,7 @@ Ninguno.
 
 ## Cambios de aspecto
 
-- `index.html`: cambia en escritorio-claro (0,1 %), movil-claro (7,9 %), escritorio-oscuro (0,1 %), movil-oscuro (10,4 %) · cambios/index__escritorio-claro.png · cambios/index__movil-claro.png
+Ninguna página se ve distinta que antes.
 
 ## Para saber
 
