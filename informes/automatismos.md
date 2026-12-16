@@ -1,8 +1,8 @@
 # Comprobación de «automatismos»
 
-16/12/2026 00:41 · 54 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
+16/12/2026 15:36 · 58 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
 
-**0 errores · 0 avisos · 0 páginas con cambios de aspecto**
+**0 errores · 0 avisos · 4 páginas con cambios de aspecto**
 
 ## Errores
 
@@ -14,7 +14,10 @@ Ninguno.
 
 ## Cambios de aspecto
 
-Ninguna página se ve distinta que antes.
+- `p6_1_cinta_reversible.html`: página nueva (no había referencia)
+- `p6_2_prensa_pulsacion_larga.html`: página nueva (no había referencia)
+- `p6_3_bombas_por_turnos.html`: página nueva (no había referencia)
+- `p6_4_semaforo_obras.html`: página nueva (no había referencia)
 
 ## Para saber
 
