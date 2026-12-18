@@ -1,6 +1,6 @@
 # Comprobación de «maquinas»
 
-17/12/2026 11:12 · 44 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
+18/12/2026 10:46 · 44 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
 
 **0 errores · 0 avisos · 0 páginas con cambios de aspecto**
 
