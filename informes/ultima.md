@@ -1,4 +1,4 @@
-# Última comprobación: 23/12/2026 12:41
+# Última comprobación: 24/12/2026 12:47
 
 | Web | Errores | Avisos | Páginas que han cambiado |
 |---|---|---|---|
@@ -6,4 +6,4 @@
 | domotica | 0 | 0 | 0 de 14 |
 | maquinas | 0 | 0 | 0 de 44 |
 
-[Ver la ejecución](https://github.com/BernardoTorio/comprobaciones/actions/runs/51323361715)
+[Ver la ejecución](https://github.com/BernardoTorio/comprobaciones/actions/runs/51578348120)
