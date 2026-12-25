@@ -1,6 +1,6 @@
 # Comprobación de «domotica»
 
-24/12/2026 11:48 · 14 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
+25/12/2026 11:42 · 14 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
 
 **0 errores · 0 avisos · 0 páginas con cambios de aspecto**
 
