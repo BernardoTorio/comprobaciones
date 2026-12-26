@@ -1,6 +1,6 @@
 # Comprobación de «automatismos»
 
-25/12/2026 11:46 · 59 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
+26/12/2026 11:15 · 59 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
 
 **0 errores · 1 avisos · 0 páginas con cambios de aspecto**
 

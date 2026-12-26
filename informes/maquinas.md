@@ -1,12 +1,12 @@
 # Comprobación de «maquinas»
 
-25/12/2026 11:45 · 44 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
+26/12/2026 11:14 · 44 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
 
-**1 errores · 0 avisos · 0 páginas con cambios de aspecto**
+**0 errores · 0 avisos · 0 páginas con cambios de aspecto**
 
 ## Errores
 
-- en la web publicada, `test_repaso_2.html` no responde (HTTP Error 503: Service Unavailable)
+Ninguno.
 
 ## Avisos
 
