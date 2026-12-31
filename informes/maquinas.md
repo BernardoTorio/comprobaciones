@@ -1,8 +1,8 @@
 # Comprobación de «maquinas»
 
-30/12/2026 12:08 · 45 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
+31/12/2026 12:38 · 45 páginas × 4 variantes (escritorio-claro, movil-claro, escritorio-oscuro, movil-oscuro)
 
-**0 errores · 0 avisos · 4 páginas con cambios de aspecto**
+**0 errores · 0 avisos · 0 páginas con cambios de aspecto**
 
 ## Errores
 
@@ -14,10 +14,7 @@ Ninguno.
 
 ## Cambios de aspecto
 
-- `cargas.html`: cambia en movil-claro (36,6 %), movil-oscuro (27,2 %) · cambios/cargas__movil-claro.png · cambios/cargas__movil-oscuro.png
-- `index.html`: cambia en escritorio-claro (0,1 %), movil-claro (0,3 %), escritorio-oscuro (menos del 0,1 %), movil-oscuro (0,2 %) · cambios/index__escritorio-claro.png · cambios/index__movil-claro.png
-- `variador.html`: cambia en escritorio-claro (6,4 %), movil-claro (41,4 %), escritorio-oscuro (7,9 %), movil-oscuro (34,2 %) · cambios/variador__escritorio-claro.png · cambios/variador__movil-claro.png
-- `variador_conexionado.html`: página nueva (no había referencia)
+Ninguna página se ve distinta que antes.
 
 ## Para saber
 
